@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2 Score
+Random Forest,2686.92,3329.98,0.9399
+Extra Trees,2667.88,3334.56,0.9397
+Gradient Boosting,1761.57,2197.02,0.9738
