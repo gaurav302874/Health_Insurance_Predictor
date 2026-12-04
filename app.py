@@ -10,7 +10,7 @@ import streamlit as st
 # --------------------------------
 
 ROOT = Path(__file__).parent
-MODEL_PATH = ROOT / "models" / "best_model.joblib"
+MODEL_PATH = ROOT / "best_model.joblib"
 
 st.set_page_config(
     page_title="Health Insurance Cost Predictor",
