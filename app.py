@@ -281,26 +281,22 @@ with nav4:
 
 
 # ---------------- HOME PAGE ----------------
+# ---------------- HOME PAGE ----------------
 
 if st.session_state.page == "home":
 
     st.markdown("""
     <div class="hero">
-
         <div class="hero-illustration">🏥 🩺 💚</div>
-
         <h1>Health Insurance Price Predictor</h1>
-
         <div class="project-badge">
             ✧ A Machine Learning Based Project
         </div>
-
         <p class="hero-description">
             Predict the estimated health insurance cost based on
             personal, medical and lifestyle factors using a trained
             Machine Learning model.
         </p>
-
     </div>
     """, unsafe_allow_html=True)
 
@@ -310,7 +306,7 @@ if st.session_state.page == "home":
 
     with center1:
         if st.button(
-            "▣  Predict Insurance Price  →",
+            "▣ Predict Insurance Price →",
             type="primary",
             use_container_width=True,
             key="home_predict"
@@ -320,7 +316,7 @@ if st.session_state.page == "home":
 
     with center2:
         if st.button(
-            "◷  Prediction History  →",
+            "◷ Prediction History →",
             use_container_width=True,
             key="home_history"
         ):
@@ -332,6 +328,10 @@ if st.session_state.page == "home":
         Health Insurance Price Predictor | Machine Learning Project
     </div>
     """, unsafe_allow_html=True)
+
+
+  
+        
 
 
 # ---------------- PREDICTION PAGE ----------------
