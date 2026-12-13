@@ -525,4 +525,4 @@ elif st.session_state.page == "about":
     """, unsafe_allow_html=True)
 
 
-</>
+
